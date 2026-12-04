@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logic Rules Quiz</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Logic Rules Quiz</h1>
+
+        <p class="subtitle">
+            Identify and apply the appropriate rules to complete each logical argument.
+        </p>
+
+
+        <!-- NAME INPUT SECTION -->
+
+        <div id="startScreen">
+
+            <h2>Before We Begin!</h2>
+
+            <p>Enter your name to start the quiz.</p>
+
+            <input type="text" id="userName" placeholder="Enter your name">
+
+            <button onclick="startQuiz()">Start Quiz</button>
+
+        </div>
+
+        <!-- QUIZ SECTION -->
+
+        <div id="quiz">
+
+            <div class="progress-container">
+                <div class="progress-bar" id="progress"></div>
+            </div>
+
+            <div class="question-number" id="questionNumber"></div>
+
+            <div class="question" id="questionText"></div>
+
+            <div class="formula" id="formula"></div>
+
+            <div class="options" id="options"></div>
+
+            <div class="feedback" id="feedback"></div>
+
+            <button class="next-btn" id="nextBtn" disabled onclick="nextQuestion()">
+                Next Question
+            </button>
+
+        </div>
+
+
+        <!-- RESULT SECTION -->
+
+        <div class="result" id="result">
+
+            <h1>Quiz Completed!</h1>
+
+            <div id="studentInfo">
+
+                <p>Name: <span id="displayName"></span></p>
+
+                <p>Score: <span id="displayScore"></span></p>
+
+            </div>
+
+            <div class="score" id="finalScore"></div>
+
+            <p style="text-align:center" id="message"></p>
+
+            <h2>Answer Comparison</h2>
+
+            <p style="color:#E65747">
+                Review your answers and see the correct rule for each question.
+            </p>
+
+            <div id="review"></div>
+
+            <button class="restart-btn" onclick="restartQuiz()">
+                Retake Quiz
+            </button>
+
+        </div>
+
+    </div>
+    <script src="quiz.js"></script>
+
+</body>
+
+</html>
